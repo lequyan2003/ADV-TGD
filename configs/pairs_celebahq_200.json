@@ -1,0 +1,1204 @@
+{
+  "pairs": [
+    {
+      "pair_id": "091691__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/091691.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "129859__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/129859.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "031506__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/031506.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "116166__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/116166.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "044589__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/044589.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "082097__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/082097.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "135087__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/135087.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "103926__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/103926.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "023481__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/023481.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "058242__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/058242.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "197530__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/197530.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "082166__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/082166.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "043488__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/043488.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "196840__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/196840.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "074180__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/074180.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "135057__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/135057.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "185859__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/185859.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "146584__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/146584.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "061730__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/061730.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "019987__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/019987.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "104321__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/104321.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "152962__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/152962.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "121115__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/121115.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "001138__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/001138.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "171342__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/171342.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "046524__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/046524.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "075165__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/075165.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "144875__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/144875.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "005596__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/005596.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "008930__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/008930.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "083322__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/083322.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "118223__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/118223.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "108220__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/108220.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "178848__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/178848.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "179161__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/179161.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "124303__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/124303.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "027786__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/027786.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "161814__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/161814.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "073433__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/073433.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "159169__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/159169.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "194619__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/194619.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "199561__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/199561.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "025919__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/025919.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "043177__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/043177.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "132100__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/132100.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "182063__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/182063.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "128149__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/128149.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "184925__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/184925.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "123727__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/123727.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "184763__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/184763.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "197978__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/197978.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "159589__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/159589.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "052994__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/052994.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "101875__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/101875.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "114041__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/114041.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "107719__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/107719.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "078369__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/078369.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "010277__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/010277.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "030082__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/030082.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "148100__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/148100.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "159422__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/159422.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "123492__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/123492.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "096126__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/096126.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "090687__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/090687.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "029143__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/029143.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "040582__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/040582.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "116874__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/116874.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "148166__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/148166.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "050740__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/050740.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "174262__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/174262.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "044555__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/044555.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "007392__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/007392.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "171873__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/171873.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "144227__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/144227.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "017927__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/017927.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "053872__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/053872.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "103486__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/103486.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "097128__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/097128.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "144782__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/144782.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "050312__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/050312.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "005604__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/005604.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "155119__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/155119.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "106969__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/106969.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "015192__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/015192.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "138640__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/138640.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "172186__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/172186.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "082115__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/082115.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "100307__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/100307.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "195002__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/195002.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "048754__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/048754.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "109278__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/109278.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "162770__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/162770.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "103085__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/103085.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "155111__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/155111.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "196519__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/196519.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "178445__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/178445.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "150365__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/150365.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "136425__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/136425.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "066873__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/066873.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "086619__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/086619.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "024545__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/024545.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "054166__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/054166.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "059435__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/059435.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "011709__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/011709.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "037492__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/037492.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "152892__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/152892.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "192434__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/192434.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "125566__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/125566.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "098765__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/098765.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "119791__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/119791.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "029027__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/029027.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "003959__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/003959.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "199091__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/199091.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "154892__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/154892.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "119735__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/119735.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "061286__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/061286.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "006884__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/006884.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "113173__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/113173.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "118782__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/118782.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "070697__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/070697.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "125005__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/125005.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "159107__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/159107.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "032211__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/032211.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "111938__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/111938.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "066970__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/066970.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "189762__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/189762.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "198959__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/198959.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "069600__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/069600.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "106784__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/106784.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "130043__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/130043.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "011833__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/011833.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "168049__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/168049.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "193339__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/193339.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "156976__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/156976.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "148340__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/148340.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "151241__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/151241.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "181270__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/181270.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "098877__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/098877.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "032813__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/032813.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "099723__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/099723.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "164678__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/164678.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "028167__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/028167.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "074394__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/074394.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "004448__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/004448.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "201966__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/201966.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "008990__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/008990.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "137498__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/137498.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "083027__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/083027.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "174943__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/174943.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "130845__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/130845.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "088905__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/088905.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "054134__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/054134.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "023463__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/023463.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "073916__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/073916.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "053040__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/053040.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "174049__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/174049.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "068952__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/068952.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "134874__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/134874.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "016602__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/016602.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "021857__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/021857.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "195267__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/195267.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "006761__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/006761.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "078771__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/078771.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "132260__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/132260.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "186817__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/186817.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "131763__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/131763.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "021335__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/021335.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "097152__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/097152.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "082112__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/082112.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "197643__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/197643.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "055907__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/055907.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "202475__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/202475.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "163045__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/163045.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "040123__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/040123.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "176857__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/176857.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "190633__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/190633.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "078244__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/078244.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "061754__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/061754.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "008594__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/008594.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "135781__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/135781.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "091112__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/091112.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "084267__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/084267.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "169725__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/169725.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "093110__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/093110.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "150511__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/150511.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "133926__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/133926.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "143862__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/143862.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "097512__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/097512.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "016863__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/016863.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "138067__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/138067.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "020728__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/020728.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "051957__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/051957.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "003584__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/003584.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "016692__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/016692.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "151473__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/151473.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    },
+    {
+      "pair_id": "105883__to__085807",
+      "src_path": "assets/datasets/CelebA-HQ/105883.jpg",
+      "tgt_path": "assets/datasets/target/085807.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "019548__to__047073",
+      "src_path": "assets/datasets/CelebA-HQ/019548.jpg",
+      "tgt_path": "assets/datasets/test/047073.jpg",
+      "text": "portrait photo"
+    },
+    {
+      "pair_id": "144414__to__1289",
+      "src_path": "assets/datasets/CelebA-HQ/144414.jpg",
+      "tgt_path": "celeba-hq_sample/target/1289.jpg",
+      "text": "She is with big nose, wavy hair, rosy cheeks, narrow eyes, arched eyebrows and is wearing necklace, lipstick."
+    },
+    {
+      "pair_id": "061968__to__17",
+      "src_path": "assets/datasets/CelebA-HQ/061968.jpg",
+      "tgt_path": "celeba-hq_sample/target/17.jpg",
+      "text": "This woman has pointy nose, bangs, mouth slightly open. The woman is wearing lipstick, heavy makeup."
+    },
+    {
+      "pair_id": "159344__to__17108",
+      "src_path": "assets/datasets/CelebA-HQ/159344.jpg",
+      "tgt_path": "celeba-hq_sample/target/17108.jpg",
+      "text": "He is with bags under eyes, big nose, brown hair, big lips. He wears necktie."
+    }
+  ]
+}

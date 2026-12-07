@@ -100,6 +100,17 @@ Helper scripts, all run from the project root:
 * `scripts/rescore_saved_frames.py results_ccs_eval_<tag>/run_Adv_TGD_Main`: re-scores the saved frames (no attack / last step / best step / saved pick).
 * `scripts/compute_fid.py results_ccs_eval_<tag>/run_Adv_TGD_Main`: FID of the attacked faces against the clean sources (needs `pytorch-fid`).
 * `configs/pairs_celebahq_25.json`: a 25-pair list; its sources are read from `assets/datasets/CelebA-HQ/`.
+* `configs/pairs_celebahq_200.json`: 200 pairs (seeded shuffle of CelebA-HQ sources, round robin over five targets, prompts from the 25-pair list).
+
+Results on those 200 pairs (victim IR152, `thresholds_crop1.json`, steps 40-60, FAR 0.01, victim-picked frame, about 44 victim queries per pair):
+
+| Surrogates | ASR (%) | PSNR | SSIM | FID |
+|---|---|---|---|---|
+| FaceNet + IRSE50 | 64.0 | 25.72 | 0.974 | 39.6 |
+| FaceNet + IRSE50 + ArcFace | 74.0 | 25.99 | 0.976 | 40.7 |
+| Paper (IR152) | 90.6 | 28.18 | 0.981 | 25.9 |
+
+FID is against the clean sources. With `query_attack.py` (any of the 21 frames passing) the ASR is 60.5 % and 67.0 % against 10.5 % and 8.0 % for a mismatched-target control. These runs use our own pairs and prompts, so they are not a like-for-like comparison with the paper.
 
 ---
 
