@@ -102,15 +102,20 @@ Helper scripts, all run from the project root:
 * `configs/pairs_celebahq_25.json`: a 25-pair list; its sources are read from `assets/datasets/CelebA-HQ/`.
 * `configs/pairs_celebahq_200.json`: 200 pairs (seeded shuffle of CelebA-HQ sources, round robin over five targets, prompts from the 25-pair list).
 
-Results on those 200 pairs (victim IR152, `thresholds_crop1.json`, steps 40-60, FAR 0.01, victim-picked frame, about 44 victim queries per pair):
+Results on those 200 pairs (`thresholds_crop1.json`, steps 40-60, FAR 0.01, victim-picked frame, about 44 victim queries per pair). The last two columns come from `query_attack.py`: the share of pairs where any of the 21 saved frames passes, and the same for a mismatched-target control.
 
-| Surrogates | ASR (%) | PSNR | SSIM | FID |
-|---|---|---|---|---|
-| FaceNet + IRSE50 | 64.0 | 25.72 | 0.974 | 39.6 |
-| FaceNet + IRSE50 + ArcFace | 74.0 | 25.99 | 0.976 | 40.7 |
-| Paper (IR152) | 90.6 | 28.18 | 0.981 | 25.9 |
+| Victim | Surrogates | ASR (%) | PSNR | SSIM | FID | Any of 21 (%) | Control (%) |
+|---|---|---|---|---|---|---|---|
+| IR152 | FaceNet + IRSE50 | 64.0 | 25.72 | 0.974 | 39.6 | 60.5 | 10.5 |
+| IR152 | FaceNet + IRSE50 + ArcFace | 74.0 | 25.99 | 0.976 | 40.7 | 67.0 | 8.0 |
+| IR152 | FaceNet + IRSE50 + AdaFace | 78.0 | 25.90 | 0.975 | 39.1 | 70.5 | 11.0 |
+| IR152 | FaceNet + IRSE50 + ArcFace + AdaFace | 77.5 | 26.00 | 0.976 | 39.6 | 72.0 | 9.0 |
+| FaceNet | IR152 + IRSE50 + ArcFace | 66.0 | 26.33 | 0.978 | 37.9 | 59.5 | 6.0 |
+| IRSE50 | FaceNet + IR152 + ArcFace | 12.5 | 26.12 | 0.977 | 39.6 | 33.5 | 1.0 |
+| MobileFace | FaceNet + IR152 + ArcFace | 2.0 | 26.14 | 0.977 | 38.9 | 25.5 | 0.5 |
+| Paper | IR152 victim | 90.6 | 28.18 | 0.981 | 25.9 | | |
 
-FID is against the clean sources. With `query_attack.py` (any of the 21 frames passing) the ASR is 60.5 % and 67.0 % against 10.5 % and 8.0 % for a mismatched-target control. These runs use our own pairs and prompts, so they are not a like-for-like comparison with the paper.
+FID is against the clean sources. With one ArcFace surrogate per victim the four-victim mean ASR is 38.6 %, against 85.9 % in the paper. IRSE50 and MobileFace have the strictest calibrated thresholds (0.6248 and 0.7224 at FAR 0.01) and the attacked faces only reach a mean cosine of about 0.46 and 0.45 against them, even though the surrogates pass 65-85 % of the same images. These runs use our own pairs and prompts, so they are not a like-for-like comparison with the paper.
 
 ---
 
