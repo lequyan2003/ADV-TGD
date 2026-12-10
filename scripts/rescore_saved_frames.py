@@ -1,7 +1,8 @@
 """Re-score the saved aligned frames of a main.py run with every FR model that has a threshold.
 
-main.py picks the saved step of each pair with the evaluation model's own cosine (allowed by the protocol, but it makes
-the reported ASR optimistic). For every FR model and FAR level this script reports the share of pairs above threshold for
+main.py picks the saved step of each pair with the evaluation model's own cosine (allowed by the protocol, but it
+makes the reported ASR optimistic). For every FR model and FAR level this script reports the share of pairs above
+threshold for
   src_vs_tgt : the clean source against the target (no attack)
   last       : the last saved step (no selection)
   best_step  : the best saved step by that model's own cosine
@@ -13,8 +14,8 @@ below the ASR it reports. With --pairs <manifest> the frames are blended the sam
 final_best_blended_REEVALUATED.png, which reproduces main.py's numbers.
 
 Run from the project root, after main.py wrote results_ccs_eval_<tag>/run_Adv_TGD_Main/<pair>/step_*.png:
-    ADV_THRESH_JSON=configs/thresholds_crop1.json python scripts/rescore_saved_frames.py results_ccs_eval_X/run_Adv_TGD_Main \\
-        --pairs configs/pairs_celebahq_200.json
+    ADV_THRESH_JSON=configs/thresholds_crop1.json python scripts/rescore_saved_frames.py \\
+        results_ccs_eval_X/run_Adv_TGD_Main --pairs configs/pairs_celebahq_200.json
 Set ADV_FR_CROP to the same value that main.py used.
 """
 import argparse
@@ -89,7 +90,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("run", help="main.py run folder, e.g. results_ccs_eval_X/run_Adv_TGD_Main")
     ap.add_argument("--out", default="results_analysis/selection_check.json")
-    ap.add_argument("--pairs", help="manifest of the run (pair_id, src_path, tgt_path): score the blended frames as main.py does")
+    ap.add_argument("--pairs", help="manifest of the run (pair_id, src_path, tgt_path); scores the blended frames "
+                                    "as main.py does")
     args = ap.parse_args()
 
     device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
