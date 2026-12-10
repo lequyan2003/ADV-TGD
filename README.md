@@ -97,12 +97,12 @@ The final frame is chosen among the saved steps. `--set min_eval_step=40 max_eva
 
 Helper scripts, all run from the project root:
 
-* `scripts/rescore_saved_frames.py results_ccs_eval_<tag>/run_Adv_TGD_Main`: re-scores the saved frames (no attack / last step / best step / saved pick).
+* `scripts/rescore_saved_frames.py results_ccs_eval_<tag>/run_Adv_TGD_Main --pairs <manifest>`: re-scores the saved frames (no attack / last step / best step / saved pick). With `--pairs` the frames are pasted back into the source photo as `main.py` does, which reproduces its ASR; without it the aligned crops are scored, which gives lower cosines.
 * `scripts/compute_fid.py results_ccs_eval_<tag>/run_Adv_TGD_Main`: FID of the attacked faces against the clean sources (needs `pytorch-fid`).
 * `configs/pairs_celebahq_25.json`: a 25-pair list; its sources are read from `assets/datasets/CelebA-HQ/`.
 * `configs/pairs_celebahq_200.json`: 200 pairs (seeded shuffle of CelebA-HQ sources, round robin over five targets, prompts from the 25-pair list).
 
-Results on those 200 pairs (`thresholds_crop1.json`, steps 40-60, FAR 0.01, victim-picked frame, about 44 victim queries per pair). The last two columns come from `query_attack.py`: the share of pairs where any of the 21 saved frames passes, and the same for a mismatched-target control.
+Results on those 200 pairs (`thresholds_crop1.json`, steps 40-60, FAR 0.01, victim-picked frame, about 44 victim queries per pair). The last two columns come from `query_attack.py`: the share of pairs where any of the 21 saved frames passes, and the same for a mismatched-target control (both are scored on the aligned crops, not on the image pasted back into the photo, so they sit below the ASR column).
 
 | Victim | Surrogates | ASR (%) | PSNR | SSIM | FID | Any of 21 (%) | Control (%) |
 |---|---|---|---|---|---|---|---|
@@ -116,6 +116,18 @@ Results on those 200 pairs (`thresholds_crop1.json`, steps 40-60, FAR 0.01, vict
 | Paper | IR152 victim | 90.6 | 28.18 | 0.981 | 25.9 | | |
 
 FID is against the clean sources. With one ArcFace surrogate per victim the four-victim mean ASR is 38.6 %, against 85.9 % in the paper. IRSE50 and MobileFace have the strictest calibrated thresholds (0.6248 and 0.7224 at FAR 0.01) and the attacked faces only reach a mean cosine of about 0.46 and 0.45 against them, even though the surrogates pass 65-85 % of the same images. These runs use our own pairs and prompts, so they are not a like-for-like comparison with the paper.
+
+The same 200 pairs re-scored at FAR 0.01 (ASR in %, frames pasted back into the photo). "Selected" is the frame `main.py` saved, "last step" takes no selection, "best step" is the best saved step by the victim's own cosine (an upper bound). The last column uses the thresholds in `config.py` instead of `configs/thresholds_crop1.json`; at those thresholds the unattacked source already passes for 2 %, 0.5 %, 7.5 % and 19 % of the pairs (IR152, FaceNet, IRSE50, MobileFace), so they correspond to a higher FAR on our pairs.
+
+| Victim | Surrogates | Last step | Selected | Best step | Selected, `config.py` thresholds |
+|---|---|---|---|---|---|
+| IR152 | FaceNet + IRSE50 + ArcFace | 69.0 | 74.0 | 77.0 | 95.5 |
+| FaceNet | IR152 + IRSE50 + ArcFace | 63.0 | 66.0 | 70.0 | 71.5 |
+| IRSE50 | FaceNet + IR152 + ArcFace | 10.5 | 12.0 | 15.5 | 91.5 |
+| MobileFace | FaceNet + IR152 + ArcFace | 0.5 | 2.0 | 3.0 | 85.5 |
+| Mean | | 35.8 | 38.5 | 41.4 | 86.0 |
+
+Selecting among the saved steps adds about 3 points over the last step. Most of the gap to the paper's 85.9 % mean is the threshold: with the `config.py` thresholds the same images give 86.0 %. IRSE50 is 12.0 here against 12.5 above: one pair sits on the threshold and moves with the PNG round trip.
 
 ---
 
