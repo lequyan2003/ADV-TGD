@@ -129,6 +129,19 @@ The same 200 pairs re-scored at FAR 0.01 (ASR in %, frames pasted back into the 
 
 Selecting among the saved steps adds about 3 points over the last step. Most of the gap to the paper's 85.9 % mean is the threshold: with the `config.py` thresholds the same images give 86.0 %. IRSE50 is 12.0 here against 12.5 above: one pair sits on the threshold and moves with the PNG round trip.
 
+Repo defaults end to end: the original surrogates only (no ArcFace/AdaFace), the `config.py` thresholds for training and scoring, same 200 pairs, steps 40-60, FAR 0.01. The ASR uses the loose `config.py` thresholds (see above), so it is not comparable with the calibrated table.
+
+| Victim | Surrogates | ASR (%) | PSNR | SSIM | FID |
+|---|---|---|---|---|---|
+| IR152 | FaceNet + IRSE50 | 89.5 | 26.53 | 0.978 | 38.3 |
+| FaceNet | IR152 + IRSE50 | 41.0 | 26.76 | 0.980 | 36.5 |
+| IRSE50 | FaceNet + IR152 | 94.0 | 26.69 | 0.979 | 37.5 |
+| MobileFace | FaceNet + IR152 | 78.5 | 26.58 | 0.979 | 37.5 |
+| Mean | | 75.8 | 26.64 | 0.979 | 37.5 |
+| Paper | IR152 victim | 90.6 | 28.18 | 0.981 | 25.9 |
+
+The IR152 ASR is within a point of the paper (89.5 against 90.6), but PSNR stays about 1.6 dB and FID about 12 points away, as in the calibrated runs. Training with the repo defaults therefore does not close the quality gap. The four-victim mean is 75.8 % against 85.9 %; FaceNet is the low one.
+
 ---
 
 ## 📊 Dataset Loading
