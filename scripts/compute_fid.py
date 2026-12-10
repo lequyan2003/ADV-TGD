@@ -3,6 +3,9 @@
 Needs `pytorch-fid` (its Inception weights are cached under TORCH_HOME). With few pairs (25) the 2048-d statistic is
 rough: compare runs on the same pairs, do not read the absolute value.
 
+With --floor the FID between two halves of the clean sources (different people, same distribution) is printed
+instead: the value an attack could not go below at this sample size.
+
 Run from the project root:
     python scripts/compute_fid.py results_ccs_eval_X/run_Adv_TGD_Main [more run folders ...]
 """
@@ -43,6 +46,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("runs", nargs="+", help="main.py run folders")
     ap.add_argument("--out", help="optional JSON file for the numbers")
+    ap.add_argument("--floor", action="store_true", help="FID between two halves of the clean sources")
     args = ap.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -53,7 +57,15 @@ def main():
         if len(pairs) < 2:
             print(f"{run}: skipped, {len(pairs)} pair folders")
             continue
-        mu_s, sigma_s = statistics(net, [os.path.join(d, SOURCE) for d in pairs], device)
+        source_paths = [os.path.join(d, SOURCE) for d in pairs]
+        if args.floor:
+            half = len(source_paths) // 2
+            stats_a, stats_b = (statistics(net, paths, device) for paths in (source_paths[:half], source_paths[half:]))
+            fid = float(calculate_frechet_distance(*stats_a, *stats_b))
+            results[run] = {"n_per_half": half, "fid_between_source_halves": round(fid, 2)}
+            print(f"{run}  n={half}+{len(source_paths) - half}  FID_between_source_halves={fid:.2f}", flush=True)
+            continue
+        mu_s, sigma_s = statistics(net, source_paths, device)
         for name in ATTACKED:
             found = [d for d in pairs if os.path.isfile(os.path.join(d, name))]
             if len(found) < 2:
